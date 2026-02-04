@@ -1,0 +1,5 @@
+Samsung_Galaxy_S20 59990
+iPhone_13 79990
+Xiaomi_Redmi_Note10 19990
+Samsung_Galaxy_A52 24990
+Google_Pixel_6 45000
